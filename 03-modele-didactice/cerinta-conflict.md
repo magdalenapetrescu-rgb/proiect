@@ -4,8 +4,8 @@ Exemplu fictiv, pregătit pentru exercițiul de rezolvare a conflictelor.
 
 ## Sarcină de lucru
 
-Formulați un mesaj de feedback pentru un elev.
+Ai lucrat bine, dar e nevoie de mai mult efort.
 
 ## Reflecție
 
-Ce l-ar ajuta pe elev să progreseze?
+Autoevaluarea te-ar ajuta mult. CUm ai putea sa o aplici?
